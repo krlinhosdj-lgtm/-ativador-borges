@@ -1,0 +1,41 @@
+===========================================================
+ATIVADOR BORGES CANAIS — COMO GERAR O APK NA NUVEM GRÁTIS
+===========================================================
+
+Você NÃO precisa instalar nada no seu computador!
+O GitHub compila o APK para você de graça na nuvem em 2 minutos.
+
+PASSO A PASSO (Rápido e Simples):
+
+1. Acesse https://github.com
+   (Se não tiver conta, crie uma grátis em 1 minuto).
+
+2. Crie um novo repositório:
+   - Clique no botão verde "New" (Novo repositório).
+   - Dê o nome: ativador-borges
+   - Deixe como "Public" ou "Private" (tanto faz).
+   - Clique no botão verde "Create repository" no final.
+
+3. Envie os arquivos:
+   - Na página que abrir, clique no link "uploading an existing file" (enviar arquivos existentes).
+   - Arraste TODOS os arquivos e pastas de dentro desta pasta (incluindo a pasta .github, app, gradle, build.gradle.kts, etc.) para a tela do navegador.
+   - Aguarde o envio terminar e clique no botão verde "Commit changes" (Salvar alterações).
+
+4. O GitHub compila sozinho:
+   - Clique na aba "Actions" no topo do seu repositório no GitHub.
+   - Você verá a tarefa "Gerar APK Android" rodando com uma bolinha amarela.
+   - Em cerca de 1 a 2 minutos ela fica VERDE com um visto de sucesso ✓.
+
+5. Baixar o seu APK:
+   - Clique em cima da tarefa verde "Compilar APK Ativador".
+   - Role a página até a seção "Artifacts" (Artefatos).
+   - Clique em "Ativador-BORGES-CANAIS" para baixar o arquivo ZIP com seu APK pronto!
+   - Instale esse APK no celular ou TV Box Android.
+
+Pronto! Ao abrir o aplicativo no aparelho:
+- Ele pede o código de ativação.
+- Valida com seu servidor BORGES CANAIS.
+- Baixa o UniTV Free e os 2 arquivos automaticamente.
+- Copia os arquivos para a pasta Android do aparelho.
+- Dispara a instalação do UniTV Free.
+===========================================================
